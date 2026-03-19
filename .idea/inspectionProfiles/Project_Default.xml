@@ -1,0 +1,34 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="Eslint" enabled="true" level="WARNING" enabled_by_default="true" />
+    <inspection_tool class="LossyEncoding" enabled="false" level="WARNING" enabled_by_default="false" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="numpy" />
+          <option value="torch" />
+          <option value="opencv_python" />
+          <option value="loguru" />
+          <option value="tqdm" />
+          <option value="torchvision" />
+          <option value="thop" />
+          <option value="ninja" />
+          <option value="tabulate" />
+          <option value="psutil" />
+          <option value="tensorboard" />
+          <option value="pycocotools" />
+          <option value="onnx" />
+          <option value="onnx-simplifier" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyUnresolvedReferencesInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredIdentifiers">
+        <list>
+          <option value="src.models.cnn_no_con" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
